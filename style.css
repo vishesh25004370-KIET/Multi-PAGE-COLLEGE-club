@@ -1,0 +1,71 @@
+/* style.css
+   Basic CSS only (as required). Demonstrates float and flexbox usage.
+   Comments included in the stylesheet.
+*/
+
+/* Basic resets and container */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; line-height: 1.5; color: #222; background: #fafafa; }
+.container { width: 92%; max-width: 1000px; margin: 0 auto; padding: 1rem 0; }
+
+/* Header and navigation */
+.site-header { background: #0b3954; color: #fff; }
+.nav-row { display: flex; align-items: center; justify-content: space-between; padding: 0.6rem 0; }
+.logo { display: flex; align-items: center; gap: 0.5rem; }
+.logo img { display: block; }
+.club-name { font-weight: 700; font-size: 1.1rem; }
+
+/* Main nav links - simple and consistent on all pages */
+.main-nav a { color: #fff; text-decoration: none; margin-left: 1rem; padding: 0.4rem 0.6rem; border-radius: 6px; }
+.main-nav a:hover { background: rgba(255,255,255,0.08); }
+
+/* Hero section on home */
+.hero { padding: 2rem 0; }
+.hero h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+.hero p { margin-bottom: 0.6rem; }
+
+/* Highlights cards */
+.highlights { display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap; }
+.card { background: #fff; padding: 1rem; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+.card.small { flex: 1 1 30%; min-width: 220px; }
+
+/* Footer */
+.site-footer { background: #0b1b2b; color: #fff; padding: 0.6rem 0; margin-top: 2rem; text-align: center; }
+
+/* ABOUT PAGE: float demonstration */
+/* Float the image left so text wraps around it (requirement: use float somewhere) */
+.float-left { width: 220px; margin: 0 1rem 1rem 0; float: left; border-radius: 6px; box-shadow: 0 2px 4px rgba(0,0,0,0.08); }
+
+/* Clearfix is included by a simple clear element in HTML; could also do :after */
+
+/* EVENTS PAGE: Flexbox for alignment */
+/* events-container is required to be flexbox-aligned per the assignment */
+.events-container {
+  display: flex;            /* Flexbox requirement */
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+.event-card {
+  flex: 1 1 220px;
+  padding: 1rem;
+  border-radius: 8px;
+  min-width: 220px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+}
+
+/* JOIN FORM styles */
+.join-form { background: #fff; padding: 1rem; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); max-width: 600px; }
+.join-form label { display: block; margin-top: 0.8rem; font-weight: 600; }
+.join-form input[type="text"],
+.join-form input[type="email"],
+.join-form select { width: 100%; padding: 0.6rem; margin-top: 0.2rem; border: 1px solid #ddd; border-radius: 6px; }
+.btn { margin-top: 1rem; padding: 0.6rem 1rem; border: none; border-radius: 6px; cursor: pointer; background: #0b3954; color: #fff; }
+
+/* Responsive tweaks */
+@media (max-width: 700px) {
+  .nav-row { flex-direction: column; gap: 0.6rem; align-items: flex-start; }
+  .highlights { flex-direction: column; }
+  .events-container { flex-direction: column; }
+  .float-left { float: none; display: block; width: 100%; margin-bottom: 1rem; }
+}

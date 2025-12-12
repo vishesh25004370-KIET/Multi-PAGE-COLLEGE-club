@@ -1,0 +1,69 @@
+<!--
+  events.html
+  Events / Activities page
+  Comments: Uses Flexbox to align event cards (requirement).
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Events - CampusCode Club</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="logo">
+        <img src="images/logo.png" alt="CampusCode Logo" height="50" />
+        <span class="club-name">CampusCode Club</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="join.html">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Upcoming Events</h1>
+
+    <!-- EVENTS SECTION: Flexbox required. Each event card has title, 1-2 line description, background color & border -->
+    <section class="events-container">
+      <article class="event-card" style="background:#fef3c7; border: 2px solid #f0c674;">
+        <h3>Intro to Web Dev</h3>
+        <p>Two-day workshop covering HTML, CSS, and JavaScript basics. Build a portfolio site by the end.</p>
+      </article>
+
+      <article class="event-card" style="background:#e6f4ff; border: 2px solid #a6d0ff;">
+        <h3>Embedded Systems Lab</h3>
+        <p>Hands-on sessions with Arduino/Raspberry Pi for beginners. Create sensor-based projects.</p>
+      </article>
+
+      <article class="event-card" style="background:#f0f7e6; border: 2px solid #c8e6a0;">
+        <h3>AI/ML Hack Night</h3>
+        <p>Evening hackathon focused on ML demos — image classification & simple NLP tasks.</p>
+      </article>
+
+      <!-- Additional sample event (optional) -->
+      <article class="event-card" style="background:#fff0f6; border: 2px solid #ffb6d0;">
+        <h3>Game Jam</h3>
+        <p>48-hour game jam: design, build, and pitch small games in teams.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year3"></span> CampusCode Club</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year3').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

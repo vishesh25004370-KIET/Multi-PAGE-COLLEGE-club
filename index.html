@@ -1,0 +1,66 @@
+<!--
+  index.html
+  Home page for Multi-Page College Club Website
+  Author: Vishesh Bhatt (put your roll no. & name here in final PDF)
+  Comments: Common navigation bar is included and reused across pages.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CampusCode Club - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR: Same markup must appear on all pages -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="logo">
+        <img src="images/logo.png" alt="CampusCode Logo" height="50" />
+        <span class="club-name">CampusCode Club</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="join.html">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Welcome to CampusCode Club</h1>
+      <p>We build projects, host workshops, and run hackathons to help students learn practical software & hardware skills.</p>
+      <p>Join events, collaborate with peers, and build a portfolio that employers notice.</p>
+    </section>
+
+    <section class="highlights">
+      <article class="card small">
+        <h3>Workshops</h3>
+        <p>Hands-on sessions on web dev, embedded systems and AI/ML.</p>
+      </article>
+      <article class="card small">
+        <h3>Projects</h3>
+        <p>Collaborative projects to learn real-world development workflows.</p>
+      </article>
+      <article class="card small">
+        <h3>Competitions</h3>
+        <p>Internal hackathons and inter-college contests to test your skills.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> CampusCode Club — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // small script to keep footer year current
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!--
+  about.html
+  About Club page
+  Comments: Contains 4-5 lines of description and one image.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - CampusCode Club</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- NAVBAR: same markup as index.html -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="logo">
+        <img src="/images/logo.png" alt="CampusCode Logo" height="50" />
+        <span class="club-name">CampusCode Club</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="join.html">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>About CampusCode Club</h1>
+
+    <!-- Float demonstration: image floated left with text wrapping -->
+    <img src="/images/club_meet.jpg" alt="Club meeting" class="float-left" />
+
+    <!-- 4-5 lines minimum describing the club -->
+    <p>CampusCode Club is a student-run technical community focused on practical learning.</p>
+    <p>We organize weekly sessions on web development, embedded systems, machine learning, and game development.</p>
+    <p>Members collaborate on semester-long projects to build portfolio-grade applications and hardware prototypes.</p>
+    <p>We host hackathons and coding competitions to push members beyond tutorials and into real problem-solving.</p>
+    <p>Our goal is to create makers who can think end-to-end — from idea to deployed product.</p>
+
+    <div style="clear: both;"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year2"></span> CampusCode Club</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

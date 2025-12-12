@@ -1,0 +1,73 @@
+<!--
+  join.html
+  Join Club Form page
+  Comments: Form includes Name, Branch, Year, Email and a Submit button.
+            Basic client-side validation via required attributes.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join - CampusCode Club</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="logo">
+        <img src="images/logo.png" alt="CampusCode Logo" height="50" />
+        <span class="club-name">CampusCode Club</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="join.html">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Join the CampusCode Club</h1>
+    <!-- Simple form: action can be changed to a Google Form or backend endpoint -->
+    <form class="join-form" action="#" method="post" onsubmit="alert('Form submitted (demo)'); return false;">
+      <!-- Name -->
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required placeholder="Your full name" />
+
+      <!-- Branch -->
+      <label for="branch">Branch</label>
+      <input id="branch" name="branch" type="text" required placeholder="e.g., CSE, ECE" />
+
+      <!-- Year -->
+      <label for="year">Year</label>
+      <select id="year" name="year" required>
+        <option value="">Select year</option>
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+      </select>
+
+      <!-- Email -->
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required placeholder="you@example.com" />
+
+      <!-- Submit -->
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year4"></span> CampusCode Club</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year4').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
